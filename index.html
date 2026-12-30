@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171B22">
+  <meta name="description" content="MySphere — Your personal space for planning, studying, managing expenses and organizing everyday life.">
+  <title>MySphere — Your Life, In One Sphere</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #171B22;
+      color: #F3F6F8;
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 28px 8%;
+      border-bottom: 1px solid #343D48;
+    }
+
+    .brand {
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .brand span { color: #36D6B5; }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 100px 24px 80px;
+      text-align: center;
+    }
+
+    .tag {
+      color: #36D6B5;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.15;
+      margin: 24px 0;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #36D6B5, #14B8A6, #8B5CF6);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .intro {
+      color: #A5AFBA;
+      max-width: 650px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 75px;
+      text-align: left;
+    }
+
+    .card {
+      background: #222831;
+      border: 1px solid #343D48;
+      border-radius: 24px;
+      padding: 26px;
+    }
+
+    .card h2 {
+      color: #36D6B5;
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .card p { color: #A5AFBA; font-size: 14px; }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid #343D48;
+      padding: 30px 20px;
+      color: #A5AFBA;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #36D6B5;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="brand">My<span>Sphere</span></div>
+  </header>
+
+  <main>
+    <div class="tag">One space. Everything organized.</div>
+
+    <h1>Your Life,<br><span>In One Sphere.</span></h1>
+
+    <p class="intro">
+      Meet MySphere — a personal organization experience
+      designed to bring your plans, studies, finances,
+      vehicles and everyday activities together.
+    </p>
+
+    <section class="features">
+      <article class="card">
+        <h2>Smart Planner</h2>
+        <p>Organize your tasks, schedules and important reminders.</p>
+      </article>
+
+      <article class="card">
+        <h2>Study & Work</h2>
+        <p>Bring your learning and productivity activities into one space.</p>
+      </article>
+
+      <article class="card">
+        <h2>Expense Tracker</h2>
+        <p>Keep track of your everyday expenses and financial activity.</p>
+      </article>
+
+      <article class="card">
+        <h2>Vehicle Manager</h2>
+        <p>Keep important vehicle information and maintenance reminders organized.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>MySphere © 2026</p>
+    <p style="margin-top: 10px;">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/yashukv26-boop/MySphere">GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>
